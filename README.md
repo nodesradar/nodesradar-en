@@ -1,6 +1,6 @@
 # Free Nodes Radar · Free Proxy Nodes Tested Every 6 Hours
 
-> Last updated: 2026-12-31 04:50 UTC
+> Last updated: 2026-12-31 10:49 UTC
 
 We collect free V2Ray, VLESS, VMess, Shadowsocks, Trojan, Hysteria2 and AnyTLS nodes from public sources. We test selected nodes daily by loading Google, then label working nodes by country and rank them by stability. Ready-made subscriptions for Clash, v2rayN, v2rayNG, Shadowrocket, Hiddify and sing-box.
 
@@ -20,72 +20,72 @@ Ranked by pass rate over the last 28 tests (counted from when each node first ap
 
 | # | Node | Protocol | Latency 🇩🇪 Germany | Latency 🇸🇬 Singapore | Speed | Stable |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | 🇩🇪 Germany 001 | ss | 99 ms | 5,118 ms | 71.68 MB/s | 28/28 |
-| 2 | 🇩🇪 Germany 002 | vmess | 108 ms | 881 ms | 85.25 MB/s | 28/28 |
-| 3 | 🇫🇷 France 01 | ss | 110 ms | 4,513 ms | 44.1 MB/s | 28/28 |
-| 4 | 🇦🇹 Austria 01 | ss | 111 ms | 4,815 ms | 51.56 MB/s | 28/28 |
-| 5 | 🇮🇪 Ireland 01 | ss | 120 ms | 4,680 ms | 28.14 MB/s | 28/28 |
-| 6 | 🇳🇱 Netherlands 01 | ss | 133 ms | 610 ms | 32.75 MB/s | 28/28 |
-| 7 | 🇩🇪 Germany 003 | ss | 136 ms | 560 ms | 39.94 MB/s | 28/28 |
-| 8 | 🇫🇷 France 02 | vmess | 141 ms | 5,643 ms | 47.25 MB/s | 28/28 |
-| 9 | 🇮🇹 Italy 01 | ss | 143 ms | 4,552 ms | 40.27 MB/s | 28/28 |
-| 10 | 🇳🇱 Netherlands 02 | ss | 146 ms | 783 ms | 39.49 MB/s | 28/28 |
-| 11 | 🇫🇷 France 03 | ss | 152 ms | 4,154 ms | 26.16 MB/s | 28/28 |
-| 12 | 🇬🇧 United Kingdom 01 | ss | 152 ms | 1,232 ms | 28.4 MB/s | 28/28 |
-| 13 | 🇩🇪 Germany 004 | vmess | 155 ms | — | 34.81 MB/s | 28/28 |
-| 14 | 🇩🇪 Germany 005 | ss | 162 ms | 4,219 ms | 37.02 MB/s | 28/28 |
-| 15 | 🇨🇭 Switzerland 01 | ss | 163 ms | 879 ms | 28.19 MB/s | 28/28 |
-| 16 | 🇳🇱 Netherlands 03 | ss | 167 ms | 683 ms | 63.21 MB/s | 28/28 |
-| 17 | 🇬🇧 United Kingdom 02 | ss | 169 ms | 808 ms | 20.66 MB/s | 28/28 |
-| 18 | 🇳🇱 Netherlands 04 | ss | 169 ms | 583 ms | 43.84 MB/s | 28/28 |
-| 19 | 🇫🇷 France 04 | ss | 174 ms | 4,901 ms | 24.79 MB/s | 28/28 |
-| 20 | 🇨🇭 Switzerland 02 | vmess | 178 ms | — | 30.87 MB/s | 28/28 |
-| 21 | 🇳🇱 Netherlands 05 | ss | 179 ms | 4,425 ms | 44.2 MB/s | 28/28 |
-| 22 | 🇫🇷 France 05 | ss | 181 ms | 5,248 ms | 20.44 MB/s | 28/28 |
-| 23 | 🇸🇪 Sweden 01 | ss | 189 ms | 4,674 ms | 33.62 MB/s | 28/28 |
-| 24 | 🇸🇰 Slovakia 01 | ss | 189 ms | 986 ms | 36.72 MB/s | 28/28 |
-| 25 | 🇬🇧 United Kingdom 03 | ss | 193 ms | 1,129 ms | 32.45 MB/s | 28/28 |
-| 26 | 🇬🇧 United Kingdom 04 | ss | 203 ms | 893 ms | 39.39 MB/s | 28/28 |
-| 27 | 🇬🇧 United Kingdom 05 | ss | 205 ms | 5,033 ms | 24.34 MB/s | 28/28 |
-| 28 | 🇪🇸 Spain 01 | ss | 211 ms | 4,856 ms | 5.73 MB/s | 28/28 |
-| 29 | 🇨🇭 Switzerland 03 | hysteria2 | 219 ms | 4,553 ms | 6.77 MB/s | 28/28 |
-| 30 | 🇧🇪 Belgium 01 | ss | 236 ms | 966 ms | 51.24 MB/s | 28/28 |
+| 1 | 🇳🇱 Netherlands 01 | ss | 66 ms | 4,568 ms | 43.32 MB/s | 28/28 |
+| 2 | 🇫🇷 France 01 | hysteria2 | 77 ms | 691 ms | 5.96 MB/s | 28/28 |
+| 3 | 🇩🇪 Germany 001 | ss | 83 ms | 1,406 ms | 28.44 MB/s | 28/28 |
+| 4 | 🇩🇪 Germany 002 | ss | 97 ms | 4,578 ms | 31.98 MB/s | 28/28 |
+| 5 | 🇳🇱 Netherlands 02 | ss | 137 ms | 802 ms | 47.68 MB/s | 28/28 |
+| 6 | 🇩🇪 Germany 003 | ss | 143 ms | 4,330 ms | 37.6 MB/s | 28/28 |
+| 7 | 🇩🇪 Germany 004 | vmess | 149 ms | 6,629 ms | 56.83 MB/s | 28/28 |
+| 8 | 🇬🇧 United Kingdom 01 | ss | 151 ms | 1,087 ms | 21.6 MB/s | 28/28 |
+| 9 | 🇩🇪 Germany 005 | ss | 151 ms | 4,439 ms | 47.93 MB/s | 28/28 |
+| 10 | 🇳🇱 Netherlands 03 | hysteria2 | 160 ms | 726 ms | 23.72 MB/s | 28/28 |
+| 11 | 🇬🇧 United Kingdom 02 | ss | 162 ms | 860 ms | 3.44 MB/s | 28/28 |
+| 12 | 🇬🇧 United Kingdom 03 | ss | 168 ms | 3,846 ms | 0.25 MB/s | 28/28 |
+| 13 | 🇳🇱 Netherlands 04 | vmess | 176 ms | 1,229 ms | 75.42 MB/s | 28/28 |
+| 14 | 🇫🇷 France 02 | ss | 178 ms | 4,660 ms | 9.57 MB/s | 28/28 |
+| 15 | 🇳🇱 Netherlands 05 | ss | 192 ms | 951 ms | 1.98 MB/s | 28/28 |
+| 16 | 🇨🇭 Switzerland 01 | ss | 196 ms | 551 ms | 78.29 MB/s | 28/28 |
+| 17 | 🇧🇪 Belgium 01 | ss | 207 ms | 1,190 ms | 52.84 MB/s | 28/28 |
+| 18 | 🇮🇹 Italy 01 | ss | 213 ms | 819 ms | 60.46 MB/s | 28/28 |
+| 19 | 🇸🇪 Sweden 01 | ss | 216 ms | 1,205 ms | 42.6 MB/s | 28/28 |
+| 20 | 🇬🇧 United Kingdom 04 | ss | 219 ms | 3,987 ms | 56.6 MB/s | 28/28 |
+| 21 | 🇨🇭 Switzerland 02 | hysteria2 | 221 ms | 4,832 ms | 5.24 MB/s | 28/28 |
+| 22 | 🇫🇷 France 03 | ss | 228 ms | 3,835 ms | 57.56 MB/s | 28/28 |
+| 23 | 🇫🇷 France 04 | vmess | 232 ms | 4,680 ms | 65.74 MB/s | 28/28 |
+| 24 | 🇸🇪 Sweden 02 | ss | 235 ms | 3,809 ms | 37.39 MB/s | 28/28 |
+| 25 | 🇬🇧 United Kingdom 05 | ss | 245 ms | 726 ms | 0.24 MB/s | 28/28 |
+| 26 | 🇫🇷 France 05 | ss | 248 ms | 860 ms | 40.03 MB/s | 28/28 |
+| 27 | 🇨🇭 Switzerland 03 | ss | 253 ms | 824 ms | 54.68 MB/s | 28/28 |
+| 28 | 🇦🇹 Austria 01 | ss | 259 ms | 4,223 ms | 15.81 MB/s | 28/28 |
+| 29 | 🇮🇹 Italy 02 | ss | 260 ms | 4,807 ms | 62.63 MB/s | 28/28 |
+| 30 | 🇨🇭 Switzerland 04 | ss | 261 ms | 5,466 ms | 61.46 MB/s | 28/28 |
 
 ### Copy all nodes
 
 Copy the block below, then use "Import from clipboard" in v2rayN or v2rayNG. Shadowrocket detects the clipboard automatically.
 
 ```text
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@151.242.31.153:19999?udp=1#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20001
-vmess://eyJhZGQiOiAiMjEyLjYwLjE1NC44IiwgImFpZCI6ICIwIiwgImFscG4iOiAiIiwgImZwIjogIiIsICJob3N0IjogIiIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAiaW5zZWN1cmUiOiAiMCIsICJuYW1lIjogIlRNIPCfh7nwn4eyIHwgQFJheWRpa2FseCB8IDRFOTQyQyIsICJuZXQiOiAidGNwIiwgInBhdGgiOiAiIiwgInBjcyI6ICIiLCAicG9ydCI6IDEyNzAsICJwcyI6ICLwn4ep8J+HqiBHZXJtYW55IDAwMiIsICJzY3kiOiAiYXV0byIsICJzbmkiOiAieG1maGxweS5jb20iLCAidGxzIjogInRscyIsICJ0eXBlIjogIm5vbmUiLCAidiI6ICIyIiwgInZjbiI6ICIifQ==
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@79.127.169.139:19999?udp=1#%F0%9F%87%AB%F0%9F%87%B7%20France%2001
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@154.47.19.43:19999?udp=1#%F0%9F%87%A6%F0%9F%87%B9%20Austria%2001
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@151.245.149.18:19999?udp=1#%F0%9F%87%AE%F0%9F%87%AA%20Ireland%2001
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.179:8080?udp=1#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%2001
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@212.60.154.9:19999?udp=1#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20003
-vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+Hq/Cfh7cgRnJhbmNlIDAyIiwgImFkZCI6ICI4Ny44NS4yNDUuOCIsICJwb3J0IjogMTI3MCwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJhaWQiOiAwLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIiIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSJ9
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.137:19999?udp=1#%F0%9F%87%AE%F0%9F%87%B9%20Italy%2001
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@89.222.112.204:19999?udp=1#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%2002
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@162.19.82.57:19999?udp=1#%F0%9F%87%AB%F0%9F%87%B7%20France%2003
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.114.120.46:19999?udp=1#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%2001
-vmess://eyJhZGQiOiAiNzkuMTI3LjE0MS4xMTAiLCAiYWlkIjogIjAiLCAiYWxwbiI6ICIiLCAiZnAiOiAiIiwgImhvc3QiOiAiIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJpbnNlY3VyZSI6ICIwIiwgIm5hbWUiOiAiREUg8J+HqfCfh6ogfCBAUmF5ZGlrYWx4IHwgMkFBMDQwIiwgIm5ldCI6ICJ0Y3AiLCAicGF0aCI6ICIiLCAicG9ydCI6IDEyNzAsICJwcyI6ICLwn4ep8J+HqiBHZXJtYW55IDAwNCIsICJzY3kiOiAiYXV0byIsICJzbmkiOiAieG1maGxweS5jb20iLCAidGxzIjogInRscyIsICJ0eXBlIjogIm5vbmUiLCAidiI6ICIyIn0=
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@186.241.190.18:19999?udp=1#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20005
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@178.83.209.45:19999?udp=1#%F0%9F%87%A8%F0%9F%87%AD%20Switzerland%2001
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.181:8080#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%2003
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.7.16.30:19999#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%2002
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.61:8080?udp=1#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%2004
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.109.228.244:19999?udp=1#%F0%9F%87%AB%F0%9F%87%B7%20France%2004
-vmess://eyJhZGQiOiAiMTc4Ljk0LjIxMy44IiwgImFpZCI6ICIwIiwgImFscG4iOiAiIiwgImZwIjogIiIsICJob3N0IjogIiIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAiaW5zZWN1cmUiOiAiMCIsICJuZXQiOiAidGNwIiwgInBhdGgiOiAiIiwgInBjcyI6ICIiLCAicG9ydCI6ICIxMjcwIiwgInBzIjogIvCfh6jwn4etIFN3aXR6ZXJsYW5kIDAyIiwgInNjeSI6ICJhdXRvIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJ0bHMiOiAidGxzIiwgInR5cGUiOiAibm9uZSIsICJ2IjogIjIiLCAidmNuIjogIiJ9
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.205:8080?udp=1#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%2005
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.109.228.121:19999?udp=1#%F0%9F%87%AB%F0%9F%87%B7%20France%2005
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.247.88.9:19999#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%2001
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND1AMjE3Ljc5LjExOS42NzoxOTk5OQ==#%F0%9F%87%B8%F0%9F%87%B0%20Slovakia%2001
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.114.120.221:19999#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%2003
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.181:8080#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%2001
+hysteria2://dongtaiwang.com@[2001:bc8:32d7:17b::5]:22000?security=tls&sni=www.microsoft.com&insecure=1#%F0%9F%87%AB%F0%9F%87%B7%20France%2001
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@158.173.140.209:19999?udp=1#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20001
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@64.204.147.225:19999?udp=1#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20002
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.190:8080?udp=1#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%2002
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@151.242.31.108:19999?udp=1#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20003
+vmess://eyJhZGQiOiAiMTU4LjE3My4xOTcuMTUiLCAiYWlkIjogIjAiLCAiYWxwbiI6ICIiLCAiZnAiOiAiIiwgImhvc3QiOiAieG1maGxweS5jb20iLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgIm5hbWUiOiAiRUUg8J+HqvCfh6ogfCBAUmF5ZGlrYWx4IHwgMUYzOTU0IiwgIm5ldCI6ICJ0Y3AiLCAicGF0aCI6ICIiLCAicG9ydCI6IDExMzcxLCAicHMiOiAi8J+HqfCfh6ogR2VybWFueSAwMDQiLCAic2N5IjogImF1dG8iLCAic25pIjogInhtZmhscHkuY29tIiwgInRscyI6ICJ0bHMiLCAidHlwZSI6ICJub25lIiwgInYiOiAiMiJ9
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.114.120.221:19999#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%2001
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@151.242.31.135:19999?udp=1#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20005
+hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@promo.betust.net:443#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%2003
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.114.120.46:19999?udp=1#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%2002
+ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@141.98.101.182:443#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%2003
+vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+Hs/Cfh7EgTmV0aGVybGFuZHMgMDQiLCAiYWRkIjogIjgyLjIzLjE2NS41MSIsICJwb3J0IjogMTEzNzEsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAiYWlkIjogMCwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICIiLCAidGxzIjogInRscyIsICJzbmkiOiAieG1maGxweS5jb20ifQ==
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@172.99.189.146:19999?udp=1#%F0%9F%87%AB%F0%9F%87%B7%20France%2002
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@89.222.112.206:19999?udp=1#%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%2005
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.50.214.5:19999?udp=1#%F0%9F%87%A8%F0%9F%87%AD%20Switzerland%2001
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@82.152.192.218:19999?udp=1#%F0%9F%87%A7%F0%9F%87%AA%20Belgium%2001
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.45:2999?udp=1#%F0%9F%87%AE%F0%9F%87%B9%20Italy%2001
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.247.88.63:19999#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%2001
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@87.82.61.108:19999?udp=1#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%2004
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.114.120.212:19999?udp=1#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%2005
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@93.177.115.81:19999#%F0%9F%87%AA%F0%9F%87%B8%20Spain%2001
-hysteria2://84a506ca5aca505696a454d828420b3f@140.238.213.114:50160?insecure=1#%F0%9F%87%A8%F0%9F%87%AD%20Switzerland%2003
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@82.152.192.95:19999?udp=1#%F0%9F%87%A7%F0%9F%87%AA%20Belgium%2001
+hysteria2://84a506ca5aca505696a454d828420b3f@140.238.213.114:50160?insecure=1&sni=www.bing.com#%F0%9F%87%A8%F0%9F%87%AD%20Switzerland%2002
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@178.93.91.9:19999?udp=1#%F0%9F%87%AB%F0%9F%87%B7%20France%2003
+vmess://eyJ2IjogIjIiLCAicHMiOiAi8J+Hq/Cfh7cgRnJhbmNlIDA0IiwgImFkZCI6ICI4Ny44NS4yNDUuOCIsICJwb3J0IjogMTI3MCwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJhaWQiOiAwLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIiIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSJ9
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@151.247.88.72:19999?udp=1#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%2002
+ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M@141.98.101.179:443?udp=1#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%2005
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@167.17.64.22:19999#%F0%9F%87%AB%F0%9F%87%B7%20France%2005
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@79.127.184.90:19999?udp=1#%F0%9F%87%A8%F0%9F%87%AD%20Switzerland%2003
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@154.47.19.45:19999?udp=1#%F0%9F%87%A6%F0%9F%87%B9%20Austria%2001
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@81.22.36.18:19999?udp=1#%F0%9F%87%AE%F0%9F%87%B9%20Italy%2002
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@178.83.209.36:19999?udp=1#%F0%9F%87%A8%F0%9F%87%AD%20Switzerland%2004
 ```
 
 ## Other languages
